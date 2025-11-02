@@ -1,0 +1,14 @@
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\lab_5.exe.config
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\lab_5.exe
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\lab_5.pdb
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\OpenTK.dll
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\OpenTK.GLControl.dll
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\OpenTK.pdb
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\OpenTK.xml
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\user80\Desktop\PIU\lab_5\bin\Debug\OpenTK.GLControl.xml
+C:\Users\user80\Desktop\PIU\lab_5\obj\Debug\lab_5.csproj.AssemblyReference.cache
+C:\Users\user80\Desktop\PIU\lab_5\obj\Debug\lab_5.csproj.CoreCompileInputs.cache
+C:\Users\user80\Desktop\PIU\lab_5\obj\Debug\lab_5.csproj.Up2Date
+C:\Users\user80\Desktop\PIU\lab_5\obj\Debug\lab_5.exe
+C:\Users\user80\Desktop\PIU\lab_5\obj\Debug\lab_5.pdb

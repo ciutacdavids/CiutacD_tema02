@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|c:\\users\\user80\\desktop\\piu\\lab_5\\window3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|solutionrelative:window3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|C:\\Users\\user80\\Desktop\\PIU\\lab_5\\objectoid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|solutionrelative:objectoid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|C:\\Users\\user80\\Desktop\\PIU\\lab_5\\randomizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|solutionrelative:randomizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|C:\\Users\\user80\\Desktop\\PIU\\lab_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18333627-CACC-479A-8F68-690978B20146}|lab_5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 120,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:13:13.268Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Window3D.cs",
+              "DocumentMoniker": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Window3D.cs",
+              "RelativeDocumentMoniker": "Window3D.cs",
+              "ToolTip": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Window3D.cs",
+              "RelativeToolTip": "Window3D.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAcwLwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T08:36:47.795Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Objectoid.cs",
+              "DocumentMoniker": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Objectoid.cs",
+              "RelativeDocumentMoniker": "Objectoid.cs",
+              "ToolTip": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Objectoid.cs",
+              "RelativeToolTip": "Objectoid.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAiwDoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:15:36.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Randomizer.cs",
+              "DocumentMoniker": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Randomizer.cs",
+              "RelativeDocumentMoniker": "Randomizer.cs",
+              "ToolTip": "C:\\Users\\user80\\Desktop\\PIU\\lab_5\\Randomizer.cs",
+              "RelativeToolTip": "Randomizer.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAwwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T17:52:34.287Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
